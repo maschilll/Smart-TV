@@ -1,0 +1,51 @@
+# Built application files & artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+dist/
+
+# Gradle files & cache
+.gradle/
+build/
+*/build/
+.gradletasknamecache
+gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local SDK & machine-specific configuration
+local.properties
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+.navigation/
+
+# Signing keys & secrets (never commit credentials)
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+
+# ProGuard / R8 generated outputs & crash logs
+proguard/
+*.log
+hs_err_pid*
+replay_pid*
+
+# Generated WebView assets (single source of truth is web/)
+app/src/main/assets/web/
+
+# OS & editor temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.vscode/

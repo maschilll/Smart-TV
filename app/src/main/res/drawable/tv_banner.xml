@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Deep dark slate sky backdrop -->
+    <path
+        android:fillColor="#0B1014"
+        android:pathData="M0,0H320V180H0Z" />
+
+    <!-- Subtle starlight dots -->
+    <path
+        android:fillColor="#475569"
+        android:pathData="M48,34a1.5,1.5 0,1 0,3 0a1.5,1.5 0,1 0,-3 0Z" />
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M268,28a1.6,1.6 0,1 0,3.2 0a1.6,1.6 0,1 0,-3.2 0Z" />
+    <path
+        android:fillColor="#334155"
+        android:pathData="M242,58a1.2,1.2 0,1 0,2.4 0a1.2,1.2 0,1 0,-2.4 0Z" />
+    <path
+        android:fillColor="#475569"
+        android:pathData="M74,72a1.2,1.2 0,1 0,2.4 0a1.2,1.2 0,1 0,-2.4 0Z" />
+    <path
+        android:fillColor="#334155"
+        android:pathData="M286,86a1.1,1.1 0,1 0,2.2 0a1.1,1.1 0,1 0,-2.2 0Z" />
+    <path
+        android:fillColor="#334155"
+        android:pathData="M34,92a1.1,1.1 0,1 0,2.2 0a1.1,1.1 0,1 0,-2.2 0Z" />
+
+    <!-- Minimalist layered mountain ridges -->
+    <path
+        android:fillColor="#0E161D"
+        android:pathData="M0,142 L58,108 L112,130 L176,98 L238,128 L282,110 L320,126 L320,180 L0,180 Z" />
+    <path
+        android:fillColor="#131E27"
+        android:pathData="M0,154 L46,132 L106,150 L162,126 L224,148 L274,132 L320,148 L320,180 L0,180 Z" />
+
+    <!-- Subtle inner hairline border -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M2,2H318V178H2Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#1F2D3A" />
+
+    <!-- Minimalist TV stand -->
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M156,120H164V130H156Z" />
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M134.5,130H185.5A2.5,2.5 0,0 1,188 132.5A2.5,2.5 0,0 1,185.5 135H134.5A2.5,2.5 0,0 1,132 132.5A2.5,2.5 0,0 1,134.5 130Z" />
+
+    <!-- Minimalist rounded TV frame -->
+    <path
+        android:fillColor="#101920"
+        android:pathData="M108,42H212A12,12 0,0 1,224 54V108A12,12 0,0 1,212 120H108A12,12 0,0 1,96 108V54A12,12 0,0 1,108 42Z"
+        android:strokeWidth="4"
+        android:strokeColor="#F5F5F7" />
+
+    <!-- Subtle inner top edge accent -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M112,48H208"
+        android:strokeWidth="1"
+        android:strokeColor="#243442" />
+
+    <!-- Crescent moon inside TV screen -->
+    <path
+        android:fillColor="#F5F5F7"
+        android:pathData="M154,60A21,21 0,1 0,154 102A21,21 0,1 0,154 60Z" />
+    <path
+        android:fillColor="#101920"
+        android:pathData="M163,58A18,18 0,1 0,163 94A18,18 0,1 0,163 58Z" />
+
+    <!-- Delicate 4-point star accent -->
+    <path
+        android:fillColor="#7DD3FC"
+        android:pathData="M174,62 L175.6,66.4 L180,68 L175.6,69.6 L174,74 L172.4,69.6 L168,68 L172.4,66.4 Z" />
+
+</vector>
