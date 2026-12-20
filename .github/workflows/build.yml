@@ -51,7 +51,7 @@ jobs:
           rm -rf dist
           mkdir -p dist
           cp app/build/outputs/apk/debug/app-debug.apk dist/b866f-custom-tv-launcher-armeabi-v7a-universal.apk
-          cd dist && sha256sum b866f-custom-tv-launcher-armeabi-v7a-universal.apk > SHA256SUMS.txt
+          (cd dist && sha256sum b866f-custom-tv-launcher-armeabi-v7a-universal.apk > SHA256SUMS.txt)
           ls -lh dist/
           cat dist/SHA256SUMS.txt
 
