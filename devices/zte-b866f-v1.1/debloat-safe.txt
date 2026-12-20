@@ -1,0 +1,44 @@
+# ==============================================================================
+# ZTE ZXV10 B866F V1.1 (Amlogic oppen, Android TV 14) - Safe Non-Launcher Debloat
+# Sumber: Gathin23/cleanyourtv docs/devices/zte-b866f.md
+#
+# PERINGATAN KERAS — JANGAN PERNAH DISABLE PAKET BERIKUT:
+#   - com.google.android.tvlauncher         (FLAG_SYSTEM launcher - watchdog!)
+#   - com.ebsproject.drawer                 (FLAG_SYSTEM launcher - watchdog!)
+#   - Launcher bawaan Telkom/IndiHome/ZTE   (FLAG_SYSTEM launcher apa pun!)
+#   - com.control.device                    (ZteKeyInterceptorReceiver watchdog)
+#   - com.ztestb.basecomp                   (Middleware ZTE)
+#   - tv.upgrade.service                    (Middleware ZTE)
+#   - com.zte.TVDaemon                      (Daemon TV ZTE)
+#   - com.zte.tv.ydaemon                    (Daemon TV ZTE)
+#   - com.BluetoothRemote.Service           (Pairing remote Bluetooth)
+#   - com.google.android.tungsten.setupwraith (Pemilik Wi-Fi tersimpan saat setup)
+#
+# Menonaktifkan SEMUA launcher FLAG_SYSTEM memicu broadcast FACTORY_RESET
+# ~60 detik setelah boot berikutnya dan menghapus seluruh data STB (/data)!
+# Launcher CleanYourTV memakai HomeKeyService + stock_home_redirect=auto
+# sehingga launcher bawaan tetap aktif dan aman.
+#
+# Paket di bawah hanya menonaktifkan aplikasi non-launcher (pm disable-user --user 0),
+# tidak menghapus apa pun dan dapat dikembalikan kapan saja dengan --restore.
+# ==============================================================================
+
+com.android.printspooler
+com.android.providers.calendar
+com.android.providers.contacts
+com.android.tv.feedbackconsent
+com.EBS.boot
+com.google.android.feedback
+com.google.android.katniss
+com.google.android.marvin.talkback
+com.google.android.play.games
+com.google.android.syncadapters.calendar
+com.google.android.tts
+com.google.android.tvrecommendations
+com.google.android.videos
+com.limit.NetSpeed
+com.valor.mfc.droid.tvapp.generic
+
+# Opsional: buka tanda komentar di bawah jika Anda sudah memakai SmartTube
+# dan tidak lagi membutuhkan aplikasi YouTube resmi yang penuh iklan.
+# com.google.android.youtube.tv

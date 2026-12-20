@@ -1,0 +1,20 @@
+# Gradle & Android build artifacts
+**/build/
+**/.gradle/
+**/local.properties
+
+# IDE / OS
+*.iml
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local ADB backups & Python venv
+backup/
+tools/venv/
+**/__pycache__/
+*.pyc
+
+# Keep ready-to-install release APKs in dist/
+!dist/
+!dist/*.apk
